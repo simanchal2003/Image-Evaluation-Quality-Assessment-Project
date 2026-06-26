@@ -12,8 +12,8 @@ The sample size (within a 25–30 image range) was kept intentionally small to p
 
 | File | Description |
 |---|---|
-| [`tracker/Image_Evaluation_Tracker.xlsx`](tracker/Image_Evaluation_Tracker.xlsx) | Full row-by-row evaluation of all 28 images, with a live-formula summary dashboard and a guidelines reference tab |
-| [`report/Image_Evaluation_Report.pdf`]([report/Image_Evaluation_Report.pdf](https://github.com/simanchal2003/Image-Evaluation-Quality-Assessment-Project/blob/main/Image_Evaluation_Report.docx)) | Written report covering methodology, findings, and recommendations |
+| [`Image_Evaluation_Tracker.xlsx`](Image_Evaluation_Tracker.xlsx) | Full row-by-row evaluation of all 28 images, with a live-formula summary dashboard and a guidelines reference tab |
+| [`Image_Evaluation_Report.docx`](Image_Evaluation_Report.docx) | Written report covering methodology, findings, and recommendations |
 
 ## Methodology
 
